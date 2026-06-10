@@ -1,5 +1,6 @@
-# Student Grade Calculator
-# CIS261 - Student Records Manager
+#Jonathan Phillips
+#CIS261
+#WK10 VIBE Coding
 
 import os
 
